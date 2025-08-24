@@ -1,0 +1,2 @@
+D:\TASM\TASM %1
+D:\TASM\TLINK %1
